@@ -1,4 +1,4 @@
-# IosHLE
+# iOSHLE
 
 ![Status](https://img.shields.io/badge/status-active%20development-orange)
 ![Platform](https://img.shields.io/badge/platform-Windows-0078D6?logo=windows&logoColor=white)
